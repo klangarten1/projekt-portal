@@ -1,10 +1,10 @@
 # Projekt Portal
 
-Das Portal unterstützt Einzelpersonen, Teams und Gemeinschaften dabei, Projektideen in allen Lebens- und Geschäftsbereichen zu verwirklichen – und bündelt dafür alle wichtigen Services, Tools und Hilfen an einem Ort.[1]
+Das Portal unterstützt Einzelpersonen, Teams und Gemeinschaften dabei, Projektideen in allen Lebens- und Geschäftsbereichen zu verwirklichen – und bündelt dafür alle wichtigen Services, Tools und Hilfen an einem Ort.
 
 ## Die drei Kernaspekte
 
-- **Das Projekt:** Fokus auf Projektentwicklung in klassischen und neuen Bereichen wie Arbeit, Bildung, Familie, Freizeit, Innovation, Nachhaltigkeit etc.; mit direkter Integration von Immobilien/Lokationen für die Umsetzung.[1]
+- **Das Projekt:** Fokus auf Projektentwicklung in klassischen und neuen Bereichen wie Arbeit, Bildung, Familie, Freizeit, Innovation, Nachhaltigkeit etc.; mit direkter Integration von Immobilien/Lokationen für die Umsetzung.
 - **Der Mensch:** Individuelle Profile mit Selbstdarstellung, Skill-Matching, Potenzialentfaltung; Hilfestellung bei Gründung und Entwicklung eigener Ideen.
 - **Die Gemeinschaft:** Kollaboration, Gruppenarbeit, transparente Kommunikation, Aufgabenmanagement und Dokumentation stehen im Vordergrund.
 
